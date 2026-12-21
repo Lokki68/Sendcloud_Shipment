@@ -1,0 +1,63 @@
+{
+    "id": "052165cb-636a-42d7-b296-8839686041fc",
+    "name": "ALProject1",
+    "publisher": "Default Publisher",
+    "version": "1.0.0.0",
+    "brief": "",
+    "description": "",
+    "privacyStatement": "",
+    "EULA": "",
+    "help": "",
+    "url": "",
+    "logo": "",
+    "dependencies": [
+        {
+            "id": "3099ffc7-4cf7-4df6-9b96-7e4bc2bb587c",
+            "name": "Subscription Billing",
+            "publisher": "Microsoft",
+            "version": "29.0.54011.57293"
+        },
+        {
+            "id": "cc11c22e-5ca3-423f-8804-88cac6d91983",
+            "name": "Dynamics BC Excel Reports",
+            "publisher": "Microsoft",
+            "version": "29.0.54011.57293"
+        },
+        {
+            "id": "70912191-3c4c-49fc-a1de-bc6ea1ac9da6",
+            "name": "Intrastat Core",
+            "publisher": "Microsoft",
+            "version": "29.0.54011.57293"
+        },
+        {
+            "id": "24f54185-e697-4e03-bae0-f134f2d69673",
+            "name": "Payment Management FR",
+            "publisher": "Microsoft",
+            "version": "29.0.54011.57293"
+        },
+        {
+            "id": "44469049-4bb4-4a32-82ab-f6c34d0204d3",
+            "name": "E-Reporting FR",
+            "publisher": "Microsoft",
+            "version": "29.0.54011.57293"
+        }
+    ],
+    "screenshots": [],
+    "platform": "1.0.0.0",
+    "application": "29.0.54011.57293",
+    "idRanges": [
+        {
+            "from": 50100,
+            "to": 50999
+        }
+    ],
+    "resourceExposurePolicy": {
+        "allowDebugging": true,
+        "allowDownloadingSource": true,
+        "includeSourceInSymbolFile": true
+    },
+    "runtime": "18.0",
+    "features": [
+        "NoImplicitWith"
+    ]
+}
